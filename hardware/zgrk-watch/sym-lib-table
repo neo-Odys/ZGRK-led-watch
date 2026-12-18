@@ -1,4 +1,4 @@
 (sym_lib_table
 	(version 7)
-	(lib (name "easyeda") (type "KiCad") (uri "${KIPRJMOD}/lib") (options "") (descr ""))
+	(lib (name "easyeda") (type "KiCad") (uri "/home/neoodys/Documents/GitHub/ZGRK-led-watch/hardware/zgrk-watch/lib") (options "") (descr ""))
 )
