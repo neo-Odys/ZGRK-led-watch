@@ -1,0 +1,125 @@
+** Drc report for zgrk-watch.kicad_pcb **
+** Created on 2026-12-22T14:43:01 **
+** Report includes: Errors, Warnings **
+
+** Found 29 DRC violations **
+[npth_inside_courtyard]: NPTH inside courtyard
+    Local override; error
+    @(102.9000 mm, 84.8000 mm): NPTH pad of REF**
+    @(112.0000 mm, 76.0000 mm): Footprint BT1
+[pth_inside_courtyard]: PTH inside courtyard
+    Local override; error
+    @(122.4500 mm, 79.5300 mm): PTH pad 4 [unconnected-(SW2-Pad4)_1] of SW2
+    @(112.0000 mm, 76.0000 mm): Footprint BT1
+[pth_inside_courtyard]: PTH inside courtyard
+    Local override; error
+    @(101.5500 mm, 79.5300 mm): PTH pad 5 [unconnected-(SW1-Pad5)] of SW1
+    @(112.0000 mm, 76.0000 mm): Footprint BT1
+[npth_inside_courtyard]: NPTH inside courtyard
+    Local override; error
+    @(122.3000 mm, 71.6000 mm): NPTH pad of REF**
+    @(112.0000 mm, 76.0000 mm): Footprint BT1
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(100.0000 mm, 60.2000 mm): Rectangle on Edge.Cuts
+    @(99.1900 mm, 86.8200 mm): Segment of SW3 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(100.0000 mm, 60.2000 mm): Rectangle on Edge.Cuts
+    @(100.0200 mm, 88.8000 mm): Segment of SW3 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(100.0000 mm, 60.2000 mm): Rectangle on Edge.Cuts
+    @(123.9800 mm, 80.7500 mm): Segment of SW2 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(100.0000 mm, 60.2000 mm): Rectangle on Edge.Cuts
+    @(124.8100 mm, 82.7300 mm): Segment of SW2 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(100.0000 mm, 60.2000 mm): Rectangle on Edge.Cuts
+    @(99.1900 mm, 80.7700 mm): Segment of SW1 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(100.0000 mm, 60.2000 mm): Rectangle on Edge.Cuts
+    @(100.0200 mm, 82.7500 mm): Segment of SW1 on F.Silkscreen
+[lib_footprint_mismatch]: Footprint 'PinHeader_1x05_P1.27mm_Vertical' does not match copy in library 'Connector_PinHeader_1.27mm'
+    Local override; warning
+    @(122.7500 mm, 86.0000 mm): Footprint J1
+[lib_footprint_mismatch]: Footprint 'PinHeader_1x02_P2.54mm_Vertical' does not match copy in library 'Connector_PinHeader_2.54mm'
+    Local override; warning
+    @(105.0000 mm, 90.7500 mm): Footprint J2
+[lib_footprint_mismatch]: Footprint 'BatteryHolder_Keystone_3034_1x20mm' does not match copy in library 'Battery'
+    Local override; warning
+    @(112.0000 mm, 76.0000 mm): Footprint BT1
+[text_thickness]: Text thickness out of range (TrueType font characters with insufficient stroke weight)
+    Rule: board setup constraints silk text thickness; warning
+    @(120.5000 mm, 90.5000 mm): PCB text 'ZGRK-watch-v1' on F.Silkscreen
+[text_thickness]: Text thickness out of range (TrueType font characters with insufficient stroke weight)
+    Rule: board setup constraints silk text thickness; warning
+    @(114.8000 mm, 65.6000 mm): PCB text 'CR2032' on B.Silkscreen
+[text_thickness]: Text thickness out of range (TrueType font characters with insufficient stroke weight)
+    Rule: board setup constraints silk text thickness; warning
+    @(120.8000 mm, 85.3000 mm): PCB text 'V' on B.Silkscreen
+[text_thickness]: Text thickness out of range (TrueType font characters with insufficient stroke weight)
+    Rule: board setup constraints silk text thickness; warning
+    @(120.8000 mm, 86.6000 mm): PCB text 'no' on B.Silkscreen
+[text_thickness]: Text thickness out of range (TrueType font characters with insufficient stroke weight)
+    Rule: board setup constraints silk text thickness; warning
+    @(120.8000 mm, 88.8000 mm): PCB text 'BAT!' on B.Silkscreen
+[text_thickness]: Text thickness out of range (TrueType font characters with insufficient stroke weight)
+    Rule: board setup constraints silk text thickness; warning
+    @(122.1000 mm, 90.6000 mm): PCB text 'V' on B.Silkscreen
+[text_thickness]: Text thickness out of range (TrueType font characters with insufficient stroke weight)
+    Rule: board setup constraints silk text thickness; warning
+    @(115.6000 mm, 85.6000 mm): PCB text 'GND here
+' on B.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(120.1000 mm, 70.5000 mm): Segment on F.Silkscreen
+    @(120.5000 mm, 70.5900 mm): Circle of D60 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(122.0000 mm, 70.5750 mm): Circle of D65 on F.Silkscreen
+    @(120.1000 mm, 70.5000 mm): Segment on F.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(105.8500 mm, 80.1000 mm): Circle of Q2 on F.Silkscreen
+    @(105.7500 mm, 80.5000 mm): Pad 1 [/LIGHT_EN] of Q2 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(101.2200 mm, 79.0000 mm): Segment of BT1 on B.Silkscreen
+    @(101.5500 mm, 79.5300 mm): PTH pad 5 [unconnected-(SW1-Pad5)] of SW1
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(122.7800 mm, 70.5400 mm): Segment of BT1 on B.Silkscreen
+    @(122.3000 mm, 71.6000 mm): NPTH pad of REF**
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(122.7800 mm, 79.0000 mm): Segment of BT1 on B.Silkscreen
+    @(122.4500 mm, 79.5300 mm): PTH pad 4 [unconnected-(SW2-Pad4)_1] of SW2
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(101.2200 mm, 79.6300 mm): Segment of BT1 on B.Silkscreen
+    @(101.5500 mm, 79.5300 mm): PTH pad 5 [unconnected-(SW1-Pad5)] of SW1
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(104.6900 mm, 82.8500 mm): Arc of BT1 on B.Silkscreen
+    @(102.9000 mm, 84.8000 mm): NPTH pad of REF**
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(122.7800 mm, 79.6300 mm): Segment of BT1 on B.Silkscreen
+    @(122.4500 mm, 79.5300 mm): PTH pad 4 [unconnected-(SW2-Pad4)_1] of SW2
+
+** Found 0 unconnected pads **
+
+** Found 0 Footprint errors **
+
+** Ignored checks **
+    - Footprint has no courtyard defined
+    - Track endpoint not centered on via
+    - Tuning profile track geometries
+    - Footprint doesn't match symbol's footprint filters
+    - Footprint component type doesn't match footprint pads
+
+** End of Report **
